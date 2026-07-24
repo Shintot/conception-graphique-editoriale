@@ -17,7 +17,7 @@ Mon travail a porté sur :
 - la mise en forme de données issues de sources publiques et internes ;
 - la mise en page et la préparation du document final.
 
-**Outils et compétences :** Affinity, Python, Pandas, datavisualisation, cartographie et conception éditoriale.
+**Outils et compétences :** Affinity, Python, Pandas, Géomilo, et conception éditoriale.
 
 ![Couverture du Portrait de territoire](./assets/dse-cover.png)
 
