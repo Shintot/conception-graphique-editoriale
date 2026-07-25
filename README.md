@@ -125,6 +125,32 @@ Mon travail a porté sur :
 
 ---
 
+## Landing page Géomilo
+
+Conception UI/UX et développement de la **landing page de Géomilo**, le Système d'Information Géographique utilisé par le réseau des Missions Locales pour visualiser, analyser et valoriser les données territoriales.
+
+Le projet présente l'outil, ses principales fonctionnalités, ses exemples d'utilisation et les informations utiles pour les structures souhaitant accéder à l'application ou mieux comprendre ses apports.
+
+Mon travail a porté sur :
+
+- la définition de la structure de la page, des sections de contenu et du parcours de lecture ;
+- la conception d'une direction graphique claire, cohérente avec l'univers cartographique de Géomilo ;
+- la mise en avant des fonctionnalités, des cas d'usage et des bénéfices pour les équipes ;
+- la préparation des visuels de présentation, puis le développement front-end de la landing page.
+
+**Outils et compétences :** Affinity, React, Remix, JavaScript, Tailwind CSS, responsive design, conception UI/UX et valorisation éditoriale.
+
+![Page d'accueil de la landing page Géomilo](./assets/Geomilo-ld.png)
+
+![Présentation de l'interface cartographique de Géomilo](./assets/Geomilo-ld-1.png)
+
+![Exemples d'utilisation de Géomilo](./assets/Geomilo-ld-2.png)
+
+![Présentation des fonctionnalités de Géomilo](./assets/Geomilo-ld-3.png)
+
+
+---
+
 ## Iconographie cartographique — Géomilo
 
 Conception d’une famille de pictogrammes et de marqueurs SVG pour **Géomilo**, le Système d’Information Géographique utilisé au sein du réseau des Missions Locales.
