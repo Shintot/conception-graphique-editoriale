@@ -50,4 +50,23 @@ Mon travail a porté sur :
 
 ---
 
+## Iconographie cartographique — Géomilo
+
+Conception d’une famille de pictogrammes et de marqueurs SVG pour **Géomilo**, le Système d’Information Géographique utilisé au sein du réseau des Missions Locales.
+
+L’objectif était de faciliter l’identification des différentes catégories de données sur la carte, tout en conservant une identité visuelle cohérente entre les marqueurs individuels et les regroupements de points.
+
+Mon travail a porté sur :
+
+- la création et la vectorisation des pictogrammes ;
+- la déclinaison des icônes en marqueurs et en clusters ;
+- la mise en place d’un code couleur par catégorie ;
+- l’adaptation des fichiers SVG pour leur intégration dans les cartes Leaflet.
+
+**Outils et compétences :** Affinity, SVG, Leaflet, iconographie et conception d’interfaces cartographiques.
+
+![Famille de pictogrammes et marqueurs conçue pour Géomilo](./assets/geomilo-iconographie.png)
+
+---
+
 *Projets réalisés dans le cadre de mes fonctions à la Mission Locale du Lot. Les données et contenus institutionnels restent rattachés à leurs producteurs respectifs. Ce dépôt est présenté à des fins de portfolio.*
