@@ -1,8 +1,8 @@
 # Conception graphique & éditoriale
 
-Quelques exemples de documents réalisés dans le cadre de mes missions à la Mission Locale du Lot.
+Quelques exemples de projets réalisés dans le cadre de mes missions à la Mission Locale du Lot.
 
-Ces projets mêlent conception graphique, mise en page, hiérarchisation de l'information, création de graphiques et valorisation de données.
+Ces réalisations mêlent conception graphique et éditoriale, UI/UX, mise en page, création de graphiques, iconographie et développement front-end.
 
 ---
 
@@ -17,7 +17,7 @@ Mon travail a porté sur :
 - la mise en forme de données issues de sources publiques et internes ;
 - la mise en page et la préparation du document final.
 
-**Outils et compétences :** Affinity, Python, Pandas, Géomilo, et conception éditoriale.
+**Outils et compétences :** Affinity, Python, Pandas, Claude, GPT, datavisualisation, cartographie et conception éditoriale.
 
 ![Couverture du Portrait de territoire](./assets/dse-cover.png)
 
@@ -39,13 +39,64 @@ Mon travail a porté sur :
 - la création des graphiques et des blocs d'indicateurs ;
 - la mise en page des analyses et la préparation du document final.
 
-**Outils et compétences :** Affinity, datavisualisation, traitement de données et conception éditoriale.
+**Outils et compétences :** Affinity, Python, Pandas, Claude, GPT, datavisualisation, et conception éditoriale.
 
 ![Couverture du Bilan d'activité 2025](./assets/bilan-cover.png)
 
 ![Exemple de mise en forme des premiers accueils](./assets/bilan-premiers-accueils.png)
 
 ![Exemple de présentation de la relation avec les entreprises](./assets/bilan-relation-entreprise.png)
+
+
+---
+
+
+## Site web de la Mission Locale du Lot
+
+Conception UI/UX et développement du site web de la **Mission Locale du Lot**, pensé pour faciliter l'accès des jeunes aux services, aux offres d'emploi, aux ateliers et aux informations des différentes antennes.
+
+Le projet comprend une interface responsive, un mode clair et sombre, des contenus dynamiques ainsi que plusieurs parcours et formulaires destinés aux jeunes et aux employeurs.
+
+Mon travail a porté sur :
+
+- la définition de l'arborescence, des parcours utilisateurs et de la direction graphique ;
+- la création de moodboards, de composants réutilisables et d'un système d'interface cohérent ;
+- la conception des formulaires de préinscription et de dépôt d'offres, ainsi que des écrans consacrés aux emplois et aux ateliers ;
+- l'intégration d'éléments interactifs et de visuels 3D, puis le développement front-end du site.
+
+**Outils et compétences :** Affinity, React, Remix, JavaScript, Tailwind CSS, Radix UI, responsive design et conception UI/UX.
+
+![Page d'accueil du site en modes clair et sombre](./assets/site-ml-home-dark-mode.jpg)
+
+![Formulaire de préinscription](./assets/site-ml-preinscription.jpg)
+
+![Présentation des offres d'emploi](./assets/site-ml-offres-emploi.jpg)
+
+
+---
+
+## Intranet SharePoint ML46
+
+Conception de l'interface de l'**intranet ML46** sur SharePoint, pensé pour centraliser les documents internes, les procédures, les comptes rendus, les demandes administratives et les espaces dédiés aux différentes équipes.
+
+Le projet comprend une page d'accueil structurée par usages, des entrées rapides vers les principaux espaces, des pages de contenus organisées par thématiques ainsi que des workflows automatisés pour faciliter le suivi des demandes et la transmission d'informations.
+
+Mon travail a porté sur :
+
+- la définition de l'organisation générale de l'intranet et des parcours d'accès aux informations ;
+- la conception d'une interface simple, lisible et adaptée aux usages internes des salariés ;
+- la structuration des bibliothèques, listes et pages SharePoint ;
+- la création de workflows Power Automate pour automatiser certaines étapes administratives et les notifications aux équipes.
+
+**Outils et compétences :** SharePoint, Power Automate, Microsoft 365, conception d'interface, automatisation de workflows et organisation documentaire.
+
+![Page d'accueil de l'intranet ML46](./assets/intranet.jpg)
+
+![Exemple d'espace dédié aux comptes rendus](./assets/intranet_cr.jpg)
+
+![Workflow de validation d'ordre de mission avec envoi automatique de mail](./assets/intranet_workflow.png)
+
+![Workflow de notification par mail lors du dépôt d'un fichier dans une bibliothèque ou une liste](./assets/intranet_workflow-bis.png)
 
 
 ---
