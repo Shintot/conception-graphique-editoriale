@@ -101,6 +101,30 @@ Mon travail a porté sur :
 
 ---
 
+## DSE de la Mission Locale du Lot
+
+Conception UI/UX et développement du **DSE de la Mission Locale du Lot**, un diagnostic socio-économique interactif consacré aux caractéristiques du territoire et aux enjeux rencontrés par les jeunes.
+
+Le projet, encore en cours, est réalisé dans la même logique que le site web ML46 : une interface responsive, une navigation par chapitres, des contenus dynamiques, des indicateurs clés et une mise en forme pensée pour faciliter la lecture et l'exploration des données.
+
+Mon travail a porté sur :
+
+- la définition de l'arborescence, de la navigation latérale et de la direction graphique ;
+- la conception d'une interface éditoriale permettant de parcourir les thématiques du diagnostic ;
+- la création de blocs d'indicateurs, de sections de synthèse et de pages détaillées par sujet ;
+- la mise en forme des données territoriales, puis le développement front-end du site.
+
+**Outils et compétences :** Affinity, React, Remix, Codex, Claude Code, TypeScript, Tailwind CSS, datavisualisation, responsive design et conception UI/UX.
+
+![Page d'accueil du DSE de la Mission Locale du Lot](./assets/dse-home.png)
+
+![Tableau de bord et indicateurs du DSE](./assets/dse-home-bis.png)
+
+![Exemple de page thématique du DSE](./assets/dse-demo.png)
+
+
+---
+
 ## Iconographie cartographique — Géomilo
 
 Conception d’une famille de pictogrammes et de marqueurs SVG pour **Géomilo**, le Système d’Information Géographique utilisé au sein du réseau des Missions Locales.
