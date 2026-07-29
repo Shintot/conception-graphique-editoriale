@@ -50,6 +50,31 @@ Mon travail a porté sur :
 
 ---
 
+## Rapport d'activité 2025
+
+Conception complète du **Rapport d'activité 2025** de la Mission Locale du Lot, document institutionnel destiné à présenter l'activité de la structure, les parcours d'accompagnement, les dispositifs, les projets phares et les actions menées auprès des jeunes.
+
+Le projet repose sur une direction graphique plus éditoriale, avec une couverture forte, des doubles pages thématiques, des blocs de chiffres clés, des visuels de terrain, des QR codes et plusieurs niveaux de lecture pour valoriser à la fois les données, les actions et les témoignages.
+
+Mon travail a porté sur :
+
+- la conception totale de l'identité graphique du document et de sa couverture ;
+- la définition du chemin de fer, des gabarits de pages et du système de mise en page ;
+- la hiérarchisation des contenus, chiffres clés, textes d'analyse et projets présentés ;
+- la création des blocs graphiques, encadrés, compositions visuelles et éléments éditoriaux ;
+- la mise en page complète du rapport et la préparation du document final.
+
+**Outils et compétences :** Affinity, mise en page, direction artistique, conception éditoriale, traitement visuel, hiérarchisation de l'information et préparation de document institutionnel.
+
+![Couverture du Rapport d'activité 2025](./assets/RA-2025-1.jpg)
+
+![Exemple de double page consacrée aux parcours d'accompagnement](./assets/RA-2025-2.jpg)
+
+![Exemple de double page consacrée aux projets phares](./assets/RA-2025.jpg)
+
+
+---
+
 
 ## Site web de la Mission Locale du Lot
 
@@ -101,6 +126,28 @@ Mon travail a porté sur :
 
 ---
 
+## Outil de rattachement des communes
+
+Conception UI/UX et développement d'un **outil interne de rattachement des communes**, destiné aux agents d'accueil de la Mission Locale du Lot.
+
+L'objectif est de permettre, à partir du nom d'une commune, d'identifier rapidement l'antenne ou la permanence de rattachement afin d'orienter correctement la personne accueillie.
+
+Mon travail a porté sur :
+
+- la conception d'une interface simple et directe, adaptée à un usage rapide à l'accueil ;
+- la structuration des données de rattachement entre communes, antennes et permanences ;
+- la mise en place d'un moteur de recherche par commune ;
+- la création des états de recherche, de résultat et d'absence de recherche, puis le développement front-end de l'outil.
+
+**Outils et compétences :** React, Remix, JavaScript, Tailwind CSS, structuration de données, conception d'outil interne et conception UI/UX.
+
+![Interface de recherche de l'outil de rattachement des communes](./assets/rattachement-1.png)
+
+![Résultat de rattachement d'une commune à une antenne](./assets/rattachement.png)
+
+
+---
+
 ## DSE de la Mission Locale du Lot
 
 Conception UI/UX et développement du **DSE de la Mission Locale du Lot**, un diagnostic socio-économique interactif consacré aux caractéristiques du territoire et aux enjeux rencontrés par les jeunes.
@@ -147,6 +194,33 @@ Mon travail a porté sur :
 ![Exemples d'utilisation de Géomilo](./assets/Geomilo-ld-2.png)
 
 ![Présentation des fonctionnalités de Géomilo](./assets/Geomilo-ld-3.png)
+
+
+---
+
+## Outil SIG Géomilo
+
+Conception UI/UX et développement, en cours de création, de l'**outil SIG Géomilo**, pensé pour permettre aux Missions Locales de visualiser leurs données, d'analyser leur territoire et de croiser plusieurs indicateurs directement sur une interface cartographique.
+
+Le projet s'appuie sur une carte interactive, des filtres par publics, dispositifs et situations, des couches thématiques ainsi que des vues adaptées aux besoins des directions, conseillers et analystes. Il comprend également une gestion de pipeline avec Airflow, une alimentation des données via OpenSearch, une gestion des comptes avec Keycloak et un suivi SAV pour ajuster les données ou les fonctionnalités selon les besoins utilisateurs.
+
+Mon travail a porté sur :
+
+- la conception de l'interface cartographique et de ses principaux parcours d'utilisation ;
+- la structuration des filtres, des panneaux latéraux et des outils de lecture de la carte ;
+- l'intégration des couches, points d'intérêt et données territoriales ;
+- la mise en place des pipelines de données et de l'alimentation OpenSearch ;
+- la gestion des comptes utilisateurs et des accès avec Keycloak ;
+- le suivi des retours utilisateurs, des demandes SAV et des ajustements de données ;
+- la préparation des composants d'interface, puis le développement front-end de l'outil.
+
+**Outils et compétences :** Affinity, React, Remix, JavaScript, Tailwind CSS, Leaflet, Airflow, OpenSearch, Keycloak, cartographie interactive, datavisualisation, gestion de données et conception UI/UX.
+
+![Interface cartographique de l'outil SIG Géomilo](./assets/geomilo.png)
+
+![Exemple de filtres et de carte de chaleur dans Géomilo](./assets/geomilo-1.png)
+
+![Interface de gestion de compte dans Géomilo](./assets/geomilo-2.png)
 
 
 ---
